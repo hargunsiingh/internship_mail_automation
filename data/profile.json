@@ -1,0 +1,60 @@
+{
+  "name": "Hargun Singh",
+  "email": "hargunsinghnarang21@gmail.com",
+  "phone": "+91-7011831423",
+  "location": "New Delhi, India",
+  "headline": "Computer Science Engineer specializing in IIoT, AI/ML, computer vision, edge AI, backend APIs, and anomaly detection",
+  "github_url": "https://github.com/hargunsiingh",
+  "linkedin_url": "https://www.linkedin.com/in/hargun-singh-58b9612b5/",
+  "resume_url": "https://drive.google.com/file/d/1-zAZiHQaP0MjGNWNvgFTWiRh-c42O5aC/view?usp=drive_link",
+  "education": [
+    "B.Tech in Computer Science (IIOT), University School of Automation and Robotics, GGSIPU, 2023-2027",
+    "Diploma in Computer Science & Engineering, GTBPI, CGPA 8.0"
+  ],
+  "strengths": [
+    "AI/ML and deep learning",
+    "computer vision with OpenCV",
+    "real-time edge AI systems",
+    "networking and network security",
+    "automation scripting and workflow automation",
+    "software development and backend engineering",
+    "IoT backends with Python, Firebase, and ThingSpeak",
+    "anomaly detection and network security",
+    "embedded systems with ESP32, Raspberry Pi, and IMU sensors",
+    "Flask and REST APIs"
+  ],
+  "projects": [
+    "AI-based DDoS detection and mitigation research through DRDO/SIH 2024",
+    "Driver drowsiness detection using OpenCV and real-time facial landmark analysis",
+    "Smart helmet collision detection using ESP32 and MPU6050",
+    "Fall detection for elderly care using Raspberry Pi and IMU data",
+    "Prosthetic arm gesture classification using EMG signals"
+  ],
+  "target_keywords": [
+    "ai intern",
+    "machine learning intern",
+    "computer vision intern",
+    "deep learning intern",
+    "networking intern",
+    "software intern",
+    "automation intern",
+    "iot intern",
+    "embedded systems intern",
+    "edge ai intern",
+    "backend intern",
+    "python intern",
+    "flask intern",
+    "anomaly detection",
+    "network security",
+    "data science intern"
+  ],
+  "avoid_keywords": [
+    "sales",
+    "marketing",
+    "content writing",
+    "graphic design",
+    "human resources",
+    "finance",
+    "accounting"
+  ]
+}
